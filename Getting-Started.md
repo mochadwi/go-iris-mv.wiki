@@ -1,5 +1,9 @@
 Getting started to contribute to the go-iris-mv wiki!
 
+Set up wiki:
+- https://www.growingwiththeweb.com/2016/07/enabling-pull-requests-on-github-wikis.html
+- https://stackoverflow.com/a/11481887
+
 Setting Go deps (dependency management):
 - https://golang.github.io/dep/docs/installation.html
 - https://golang.github.io/dep/docs/daily-dep.html
