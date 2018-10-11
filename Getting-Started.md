@@ -8,6 +8,11 @@ Setting Go deps (dependency management):
 - https://golang.github.io/dep/docs/installation.html
 - https://golang.github.io/dep/docs/daily-dep.html
 
+Go auto-reload (nodemon for Go):
+- https://github.com/alexedwards/go-reload
+- https://github.com/oxequa/realize **RECOMMENDED**
+- https://github.com/codegangsta/gin
+
 Why Iris:
 - https://dizzy.zone/2018/01/23/Kestrel-vs-Gin-vs-Iris-on-EC2/
 - https://github.com/gin-gonic/gin/issues/560
