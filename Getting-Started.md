@@ -8,6 +8,9 @@ Setting Go deps (dependency management):
 - https://golang.github.io/dep/docs/installation.html
 - https://golang.github.io/dep/docs/daily-dep.html
 
+Troubleshooting Go deps:
+- https://golang.github.io/dep/docs/migrating.html 
+
 Go auto-reload (nodemon for Go):
 - https://github.com/alexedwards/go-reload
 - https://github.com/oxequa/realize **RECOMMENDED**
